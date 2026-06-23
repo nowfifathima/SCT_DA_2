@@ -6,7 +6,7 @@
 
 The objective of this task is to clean and prepare raw data for analysis by identifying data quality issues, checking for missing values and duplicates, converting data types, and creating a cleaned dataset ready for analysis.
 
-### 🛠️ Tools Used
+###  Tools Used
 
 * Python
 * Pandas
