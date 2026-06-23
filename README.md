@@ -1,10 +1,14 @@
-# Data Analyst Internship - Task 02
+#  Data Analyst Internship – Task 02
 
-## Data Cleaning and Preparation using Python & Pandas
+## Data Cleaning and Preparation 
+
+###  Project Overview
+
+Data cleaning is an essential step in the data analysis process. This project focuses on preparing a dataset for analysis by performing data quality checks, validating records, and transforming data into a structured format suitable for further analytical tasks.
 
 ###  Objective
 
-The objective of this task is to clean and prepare raw data for analysis by identifying data quality issues, checking for missing values and duplicates, converting data types, and creating a cleaned dataset ready for analysis.
+To clean and preprocess the dataset by identifying data quality issues, verifying data integrity, and converting relevant columns into appropriate formats.
 
 ###  Tools Used
 
@@ -14,46 +18,67 @@ The objective of this task is to clean and prepare raw data for analysis by iden
 
 ###  Dataset
 
-* Sample Superstore Dataset
+**Sample Superstore Dataset**
+
+The dataset contains information related to orders, customers, products, sales, profit, and shipping details.
 
 ###  Steps Performed
 
-1. Imported the dataset into Google Colab.
-2. Loaded the dataset using Pandas.
-3. Displayed the first five rows of the dataset.
-4. Examined dataset structure and data types using `df.info()`.
-5. Checked for missing values using `df.isnull().sum()`.
-6. Checked for duplicate records using `df.duplicated().sum()`.
-7. Removed duplicate records if found.
-8. Converted `Order Date` and `Ship Date` columns to datetime format.
-9. Saved the cleaned dataset as `Superstore_Cleaned.csv`.
-10. Downloaded the cleaned dataset for future analysis.
+#### 1. Data Import
 
-###  Key Findings
+* Uploaded the dataset into Google Colab.
+* Loaded the dataset using the Pandas library.
 
-* No missing values were found in the dataset.
-* No duplicate records were found in the dataset.
-* Date columns were successfully converted to datetime format.
-* The dataset was cleaned and prepared for further analysis and visualization.
+#### 2. Data Exploration
+
+* Displayed the first five records of the dataset.
+* Examined dataset structure, columns, and data types using `info()`.
+
+#### 3. Missing Value Analysis
+
+* Checked for missing values using `isnull().sum()`.
+* Verified data completeness across all columns.
+
+#### 4. Duplicate Record Analysis
+
+* Identified duplicate records using `duplicated().sum()`.
+* Ensured data consistency and uniqueness.
+
+#### 5. Data Type Conversion
+
+* Converted `Order Date` and `Ship Date` columns into datetime format.
+* Improved the dataset's readiness for time-based analysis.
+
+#### 6. Data Export
+
+* Saved the cleaned dataset as `Superstore_Cleaned.csv`.
+* Prepared the dataset for further analysis and visualization.
 
 ###  Project Files
 
-* `Data_Cleaning.ipynb` – Google Colab Notebook
-* `Superstore_Cleaned.csv` – Cleaned Dataset
-* `README.md` – Project Documentation
+* **Data_Cleaning.ipynb** – Google Colab notebook containing the complete data cleaning workflow.
+* **Sample - Superstore.csv** – Original dataset used for the project.
+* **Superstore_Cleaned.csv** – Cleaned dataset generated after preprocessing.
+  
 
-###  Skills Gained
+###  Skills Demonstrated
 
 * Data Cleaning
 * Data Preparation
+* Data Validation
 * Data Quality Assessment
+* Data Transformation
 * Python Programming
-* Pandas Library
+* Pandas
 * Google Colab
 
-### Result
+###  Key Learning Outcomes
 
-The dataset was successfully cleaned and prepared for analysis. Data quality checks were performed, date columns were converted to the appropriate format, and the cleaned dataset was exported for future analytical tasks.
+* Gained practical experience in cleaning and preparing real-world datasets.
+* Learned how to assess data quality and validate records.
+* Improved understanding of data preprocessing techniques using Pandas.
+* Developed skills in handling date-time data and preparing datasets for analysis.
+* Strengthened analytical thinking and problem-solving abilities in data workflows.
 
 ###  Author
 
