@@ -1,4 +1,4 @@
-#  Data Analyst Internship – Task 02
+#  Data Analyst  – Task 02
 
 ## Data Cleaning and Preparation 
 
